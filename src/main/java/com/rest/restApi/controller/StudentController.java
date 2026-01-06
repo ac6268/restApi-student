@@ -11,7 +11,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/students")
 public class StudentController {
-
+   //this one is Student service to follow mvc structure
    private final StudentService studentService;
 
    public StudentController(StudentService studentService){
